@@ -30,6 +30,17 @@
         "JavaScript"
       ],
       "featured": true
+    },
+    {
+      "name": "Greek Chicken and Potatoes",
+      "description": "A traditional Greek family recipe featuring golden-browned chicken drumsticks and tender roasted potatoes in a rich lemon, olive oil, toasted garlic and orgenao broth, served served with warm bread for dipping.",
+      "url": "https://daratsianakis.github.io/greek-chicken-and-potatoes/",
+      "source_url": "https://github.com/Daratsianakis/greek-chicken-and-potatoes",
+      "tags": [
+        "food",
+        "recipes"
+      ],
+      "featured": false
     }
   ],
   "links": [
