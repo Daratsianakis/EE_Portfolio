@@ -41,6 +41,18 @@ window.PORTFOLIO_DATA = {
         "recipes"
       ],
       "featured": false
+    },
+    {
+      "name": "Feral Fighter",
+      "description": "Game made for the WSU Crimson Game Jam 2026. Four business people. Four unexpected transformations. One Crystal. Unleash your beast and battle your friends in this Online Multiplayer 2D Platform Figthter!",
+      "url": "https://itch.io/jam/crimson-game-jam-2026/rate/5377229",
+      "source_url": "",
+      "tags": [
+        "Crimson Game Jam",
+        "2D Platform Fighter",
+        "Online Multiplayer"
+      ],
+      "featured": false
     }
   ],
   "links": [
