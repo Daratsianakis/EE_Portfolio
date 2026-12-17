@@ -6,23 +6,29 @@
 <meta name="theme-color" content="#141617">
 <meta name="description" content="{{description}}">
 <title>{{title}}</title>
-<link rel="stylesheet" href="assets/style.css">
-<script defer src="assets/instrument.js"></script>
+<link rel="stylesheet" href="assets/style.css?v=lab">
+<script defer src="assets/instrument.js?v=lab"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="screen-art" aria-hidden="true"><div class="world-grid"></div><div class="world-photo"><div class="bench-frame"></div><div class="bench-frame"></div></div><canvas id="scope-art"></canvas></div>
+<div class="screen-art" aria-hidden="true">
+ <div class="lab-scene">
+  <video id="lab-video" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback></video>
+ </div>
+ <div class="lab-shading"></div>
+ <div class="world-grid"></div>
+</div>
 <div class="glass" aria-hidden="true"></div>
 <div class="bezel" aria-hidden="true">
  <i class="screw tl"></i><i class="screw tr"></i><i class="screw bl"></i><i class="screw br"></i>
  <div class="bezel-bottom"><span class="bezel-vents"></span><span class="rail-inscription">JD · OSCILLOSCOPE</span><span class="power-lamp"></span></div>
 </div>
-<div class="power-on" aria-hidden="true"></div>
 <header class="header">
  <div class="header-inner wrap">
   <a class="brand" href="#top" aria-label="Portfolio home"><span class="mark" aria-hidden="true">JD</span><span class="brand-text">Portfolio</span></a>
   <nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#about">About</a><a href="#links">Contact ↗</a></nav>
   <div class="scroll-gauge" aria-hidden="true"><span class="dial"></span><span id="nav-readout">00%</span></div>
+  <button class="motion-toggle" type="button" aria-label="Play background animation" title="Play background animation" hidden></button>
  </div>
 </header>
 <main id="main" class="wrap">
@@ -34,6 +40,7 @@
    <div class="hero-context">{{context}}</div>
    <div class="actions" id="hero-actions">{{actions}}</div>
   </div>
+  <div class="focus"><h3>Technical focus</h3><div id="interests" class="interests">{{interests}}</div></div>
  </section>
  <section class="work" id="projects" aria-labelledby="projects-heading">
   <div class="section-heading"><h2 id="projects-heading">Selected work</h2><span class="rule" aria-hidden="true"></span></div>
@@ -41,7 +48,6 @@
  </section>
  <section class="about" id="about" aria-labelledby="about-heading">
   <div><h2 id="about-heading">About me</h2><p id="about-text" class="about-text">{{about}}</p><div class="education"><h3>Education</h3><p id="education">{{education}}</p></div></div>
-  <div class="focus"><h3>Technical focus</h3><div id="interests" class="interests">{{interests}}</div></div>
  </section>
  <section class="contact" id="links" aria-labelledby="contact-heading"><h2 id="contact-heading">Get in touch</h2><div id="links-grid" class="links-grid">{{links}}</div></section>
 </main>

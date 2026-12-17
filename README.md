@@ -1,14 +1,14 @@
 # Electrical Engineering Portfolio
 
-Static electrical engineering portfolio with a fixed oscilloscope frame, scroll-driven canvas traces, and an original Unity-rendered circuit board background. The generated HTML contains the full portfolio and works when opened directly from disk.
+Static electrical engineering portfolio with a fixed oscilloscope frame, static project sketches, and a Unity-rendered electronics lab with a slow dolly loop. The generated HTML contains the full portfolio and works when opened directly from disk.
 
 ## Files
 
 - `index.template.html` and `render_page.py` — page template and renderer
 - `index.html` — generated website
 - `assets/style.css` — theme and responsive styling
-- `assets/instrument.js` — scroll camera, copper trace, and project drawings
-- `assets/bench/` — WebP camera frames for desktop and mobile
+- `assets/instrument.js` — scroll parallax, playback controls, and project drawings
+- `assets/bench/` — 24-second H.264 lab loops and WebP posters for desktop and mobile
 - `portfolio.json` — editable site content
 - `site_data.js` — generated data for the browser
 - `edit_portfolio.py` — local graphical content manager
@@ -31,7 +31,7 @@ You can alternatively edit `portfolio.json` manually and run:
 python3 build_data.py
 ```
 
-Open `index.html` directly to preview the generated static page. Bundled visuals require no network connection. The graphical editor requires a Python installation with Tkinter.
+Open `index.html` directly to preview the generated static page. Bundled visuals require no network connection. The header control pauses background playback. Reduced-motion and data-saving settings start with the still image when supported. The graphical editor requires a Python installation with Tkinter.
 
 ## Publish with GitHub Pages
 
