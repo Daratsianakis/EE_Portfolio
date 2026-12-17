@@ -87,7 +87,10 @@ class PortfolioEditor(tk.Tk):
         ttk.Button(controls, text="↓", width=3, command=lambda: self.move_item(kind, 1)).pack(side="left", padx=2)
         fields = (
             [("name", "Project name"), ("description", "Description"), ("url", "Project URL"),
-             ("source_url", "Source repository URL"), ("tags", "Tags (comma-separated)"), ("featured", "Featured (true / false)")]
+             ("source_url", "Source repository URL"), ("tags", "Tags (comma-separated)"), ("featured", "Featured (true / false)"),
+             ("thumbnail", "Thumbnail path or HTTPS URL (optional)"),
+             ("thumbnail_alt", "Thumbnail alternative text (optional)"),
+             ("category", "Project category (optional)")]
             if kind == "projects" else
             [("name", "Display name"), ("url", "URL"), ("kind", "Icon type (github, linkedin, youtube, website, other)")]
         )
@@ -206,7 +209,7 @@ class PortfolioEditor(tk.Tk):
             DATA_FILE.write_text(original, encoding="utf-8")
             messagebox.showerror("Save failed", str(exc))
             return False
-        messagebox.showinfo("Saved", "Saved portfolio.json and generated site_data.js.\nRun bash publish.sh when ready to publish.")
+        messagebox.showinfo("Saved", "Saved portfolio.json and rebuilt index.html and site_data.js.\nRun bash publish.sh when ready to publish.")
         return True
 
     def open_site(self):

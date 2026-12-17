@@ -1,16 +1,18 @@
 # Electrical Engineering Portfolio
 
-Static, GitHub Pages compatible professional portfolio using HTML5, Tailwind CSS, custom CSS, vanilla JavaScript, and SVG. Uses the same slate engineering dashboard style as the FPGA Simulator Hub.
+Static electrical engineering portfolio with a fixed oscilloscope frame, scroll-driven canvas traces, and an original Unity-rendered circuit board background. The generated HTML contains the full portfolio and works when opened directly from disk.
 
 ## Files
 
-- `index.html` — website
+- `index.template.html` and `render_page.py` — page template and renderer
+- `index.html` — generated website
 - `assets/style.css` — theme and responsive styling
-- `assets/app.js` — renders profile, projects, links, animated SVG
+- `assets/instrument.js` — scroll camera, copper trace, and project drawings
+- `assets/bench/` — WebP camera frames for desktop and mobile
 - `portfolio.json` — editable site content
 - `site_data.js` — generated data for the browser
 - `edit_portfolio.py` — local graphical content manager
-- `build_data.py` — validates and regenerates site data
+- `build_data.py` — validates the data and rebuilds the page and site data
 - `publish.sh` — initial repository creation, Git push, GitHub Pages setup, and later updates
 
 ## Edit content locally
@@ -21,7 +23,7 @@ On macOS, open a terminal in the project folder and run:
 python3 edit_portfolio.py
 ```
 
-Use the Profile, Projects, and Professional Links tabs. Select an item, edit its fields, and choose **Apply Item Changes** or **Save Changes**. Saving regenerates `site_data.js`. Empty professional link URLs are hidden from the public site. Projects can have both a primary URL and a source URL. Links open in a new browser tab.
+Use the Profile, Projects, and Professional Links tabs. Select an item, edit its fields, and choose **Apply Item Changes** or **Save Changes**. Saving regenerates `index.html` and `site_data.js`. The project editor accepts an optional thumbnail path or URL, alternative text, and category. Empty professional link URLs are hidden from the public site. Projects can have both a primary URL and a source URL. Links open in a new browser tab.
 
 You can alternatively edit `portfolio.json` manually and run:
 
@@ -29,7 +31,7 @@ You can alternatively edit `portfolio.json` manually and run:
 python3 build_data.py
 ```
 
-Open `index.html` directly to preview the generated static page. It uses a CDN for Tailwind CSS, so an internet connection is needed for Tailwind utilities.
+Open `index.html` directly to preview the generated static page. Bundled visuals require no network connection. The graphical editor requires a Python installation with Tkinter.
 
 ## Publish with GitHub Pages
 

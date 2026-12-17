@@ -2,63 +2,79 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b1220">
-<meta name="description" content="Electrical engineering projects, systems, and applied computational work">
-<title>Electrical Engineering Portfolio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141617">
+<meta name="description" content="Joshua Daratsianakis — Electrical Engineering Student. Systems engineering, computational physics, advanced energy, and the intersection of hardware, software, and applied mathematics.">
+<title>Joshua Daratsianakis | Electrical Engineering</title>
 <link rel="stylesheet" href="assets/style.css">
-<script defer src="site_data.js"></script>
-<script defer src="assets/app.js"></script>
+<script defer src="assets/instrument.js"></script>
 </head>
 <body>
-<div class="page-shell">
- <header class="topbar">
-  <div class="brand-wrap">
-   <div class="brand-prefix mono" id="eyebrow">ENGINEERING / PROJECT PORTFOLIO</div>
-   <h1 id="site-name">Electrical Engineering Portfolio</h1>
-   <p id="site-role">Electrical Engineering Student</p>
-  </div>
-  <nav class="nav" aria-label="Main navigation"><a class="nav-btn" href="#about">About</a><a class="nav-btn" href="#projects">Projects</a><a class="nav-btn" href="#links">Professional Links</a></nav>
- </header>
- <main>
-  <section class="hero panel" aria-labelledby="hero-title">
-   <div class="hero-layout">
-    <div class="hero-copy">
-     <div class="status mono"><span class="led led-on" aria-hidden="true"></span> PORTFOLIO ONLINE <span class="hero-index">/ EE—01</span></div>
-     <h2 id="hero-title">Engineering systems from <span class="accent-a">field work</span> to <span class="accent-b">feedback</span>.</h2>
-     <p id="tagline">Systems engineering, computational physics, advanced energy, and the intersection of hardware, software, and applied mathematics.</p>
-     <div id="hero-actions"><a class="primary-btn" href="#projects">Explore Projects <span aria-hidden="true">↗</span></a><a class="secondary-btn" href="#links">Professional Links</a></div>
-    </div>
-    <aside class="signal-frame" aria-label="Animated feedback control system">
-     <div class="signal-head mono"><span>FEEDBACK CONTROL SYSTEM</span><span class="signal-state" id="pulse-label">ACTIVE</span></div>
-     <svg id="system-svg" viewBox="0 0 540 205" role="img" aria-label="Desired output and feedback enter comparison; controller, actuator, process and sensor form a closed loop"></svg>
-    </aside>
-   </div>
-  </section>
-  <div class="profile-row">
-   <section class="panel about" id="about" aria-labelledby="about-heading">
-    <div class="section-head"><div><span class="kicker mono">PROFILE / 01</span><h2 id="about-heading">About Me</h2></div><span class="section-code mono">01 / PROFILE</span></div>
-    <p id="about-text"></p>
-    <div class="info-grid"><div class="subpanel"><div class="meta-label mono">EDUCATION</div><div id="education"></div></div><div class="subpanel"><div class="meta-label mono">LOCATION</div><div id="location"></div></div></div>
-   </section>
-   <section class="panel focus" aria-labelledby="focus-heading">
-    <div class="section-head"><div><span class="kicker mono">CAPABILITIES / 02</span><h2 id="focus-heading">Technical Focus</h2></div><span class="section-code mono">02 / SKILLS</span></div>
-    <div id="interests" class="tags"></div>
-    <div class="focus-footer mono">EMPATHIZE <b>·</b> DESIGN <b>·</b> BUILD <b>·</b> TEST <b>·</b> ITERATE</div>
-   </section>
-  </div>
-  <section id="projects" class="panel projects" aria-labelledby="projects-heading">
-   <div class="section-head"><div><span class="kicker mono">SELECTED WORK / 03</span><h2 id="projects-heading">Projects</h2></div><span class="section-code mono" id="project-count">00 / PROJECTS</span></div>
-   <p class="section-lede">Design work, prototypes, computational experiments, and their implementation details.</p>
-   <div id="project-grid" class="project-grid"></div>
-  </section>
-  <section class="panel links" id="links" aria-labelledby="links-heading">
-   <div class="section-head"><div><span class="kicker mono">CONNECT / 04</span><h2 id="links-heading">Professional Links</h2></div><span class="section-code mono">04 / CONNECT</span></div>
-   <p class="section-lede">Profiles, publications, and technical resources.</p>
-   <div id="links-grid" class="links-grid"></div>
-  </section>
- </main>
- <footer class="footer mono"><span id="footer-name">Electrical Engineering Portfolio</span><span>ENGINEERING · DESIGN · COMPUTATION</span></footer>
+<a class="skip" href="#main">Skip to content</a>
+<div class="screen-art" aria-hidden="true"><div class="world-grid"></div><div class="world-photo"><div class="bench-frame"></div><div class="bench-frame"></div></div><canvas id="scope-art"></canvas></div>
+<div class="glass" aria-hidden="true"></div>
+<div class="bezel" aria-hidden="true">
+ <i class="screw tl"></i><i class="screw tr"></i><i class="screw bl"></i><i class="screw br"></i>
+ <div class="bezel-bottom"><span class="bezel-vents"></span><span class="rail-inscription">JD · OSCILLOSCOPE</span><span class="power-lamp"></span></div>
 </div>
+<div class="power-on" aria-hidden="true"></div>
+<header class="header">
+ <div class="header-inner wrap">
+  <a class="brand" href="#top" aria-label="Portfolio home"><span class="mark" aria-hidden="true">JD</span><span class="brand-text">Portfolio</span></a>
+  <nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#about">About</a><a href="#links">Contact ↗</a></nav>
+  <div class="scroll-gauge" aria-hidden="true"><span class="dial"></span><span id="nav-readout">00%</span></div>
+ </div>
+</header>
+<main id="main" class="wrap">
+ <section class="hero" id="top" aria-labelledby="site-name">
+  <div class="hero-copy">
+   <h1 id="site-name">Joshua Daratsianakis</h1>
+   <p class="role" id="site-role">Electrical Engineering Student</p>
+   <p class="tagline" id="tagline">Systems engineering, computational physics, advanced energy, and the intersection of hardware, software, and applied mathematics.</p>
+   <div class="hero-context"><strong id="education-short">Washington State University</strong><span id="location">Pullman, Washington</span><span id="availability">Seeking Summer 2027 internships</span></div>
+   <div class="actions" id="hero-actions"><a class="button" href="mailto:J.Daratsianakis@wsu.edu">Email me ↗</a></div>
+  </div>
+ </section>
+ <section class="work" id="projects" aria-labelledby="projects-heading">
+  <div class="section-heading"><h2 id="projects-heading">Selected work</h2><span class="rule" aria-hidden="true"></span></div>
+  <div id="project-grid" class="project-grid">
+      <article class="project-card featured" data-sketch="fpga">
+        <canvas class="sketch-frame" aria-hidden="true"></canvas>
+        <div class="project-content">
+          <div class="card-kicker">Featured project</div>
+          <h3><a class="card-link" href="https://projects.daratsianakis.com/FPGA_Simulator_Hub_Project/" target="_blank" rel="noopener noreferrer">FPGA Simulator Hub</a></h3>
+          <p>Interactive browser-based FPGA digital logic architecture simulators and visual learning tools.</p>
+          <div class="tags"><span class="tag">FPGA</span><span class="tag">Verilog</span><span class="tag">JavaScript</span></div>
+          <div class="card-actions"><span class="card-action">View project ↗</span><a class="source-link" href="https://github.com/Daratsianakis/FPGA_Simulator_Hub_Project" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+        </div>
+      </article>
+      <article class="project-card" data-sketch="recipe">
+        <canvas class="sketch-frame" aria-hidden="true"></canvas>
+        <div class="project-content">
+          <div class="card-kicker"></div>
+          <h3><a class="card-link" href="https://projects.daratsianakis.com/greek-chicken-and-potatoes/" target="_blank" rel="noopener noreferrer">Greek Chicken and Potatoes</a></h3>
+          <p>A traditional Greek family recipe featuring golden-browned chicken drumsticks and tender roasted potatoes in a rich lemon, olive oil, toasted garlic and orgenao broth, served served with warm bread for dipping.</p>
+          <div class="tags"><span class="tag">food</span><span class="tag">recipes</span></div>
+          <div class="card-actions"><span class="card-action">View project ↗</span><a class="source-link" href="https://github.com/Daratsianakis/greek-chicken-and-potatoes" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+        </div>
+      </article>
+      <article class="project-card" data-sketch="feral">
+        <canvas class="sketch-frame" aria-hidden="true"></canvas>
+        <div class="project-content">
+          <div class="card-kicker"></div>
+          <h3><a class="card-link" href="https://itch.io/jam/crimson-game-jam-2026/rate/5377229" target="_blank" rel="noopener noreferrer">Feral Fighter</a></h3>
+          <p>Game made for the WSU Crimson Game Jam 2026. Four business people. Four unexpected transformations. One Crystal. Unleash your beast and battle your friends in this Online Multiplayer 2D Platform Figthter!</p>
+          <div class="tags"><span class="tag">Crimson Game Jam</span><span class="tag">2D Platform Fighter</span><span class="tag">Online Multiplayer</span></div>
+          <div class="card-actions"><span class="card-action">View project ↗</span></div>
+        </div>
+      </article></div>
+ </section>
+ <section class="about" id="about" aria-labelledby="about-heading">
+  <div><h2 id="about-heading">About me</h2><p id="about-text" class="about-text">Electrical Engineering student at WSU focused on systems engineering, communications, controls, and signal processing. Hands-on experience installing solar arrays and generators, making electrical connections, and troubleshooting power optimizers and microinverters. Built FPGA-based digital systems, real-time audio processing hardware, and GPU-accelerated fluid simulations using Unity, C#, and HLSL. Seeking Summer 2027 internships in advanced energy, controls, and engineering research.</p><div class="education"><h3>Education</h3><p id="education">B.S. in Electrical Engineering — systems engineering emphasis in communications, controls, and signal processing, Washington State University, in progress.</p></div></div>
+  <div class="focus"><h3>Technical focus</h3><div id="interests" class="interests"><div class="interest">Signal Processing</div><div class="interest">Control Systems</div><div class="interest">Multiphysics Modeling</div><div class="interest">FPGA &amp; Digital Logic</div><div class="interest">Embedded Electronic Systems</div><div class="interest">Engineering Design</div></div></div>
+ </section>
+ <section class="contact" id="links" aria-labelledby="contact-heading"><h2 id="contact-heading">Get in touch</h2><div id="links-grid" class="links-grid"><a class="button primary" href="mailto:J.Daratsianakis@wsu.edu">Email me ↗</a><a class="button" href="https://github.com/Daratsianakis" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="button" href="https://www.linkedin.com/in/joshua-daratsianakis-35a5b92b3" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></section>
+</main>
+<footer class="footer wrap"><span id="footer-name">Joshua Daratsianakis</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
