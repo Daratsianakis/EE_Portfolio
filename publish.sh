@@ -76,11 +76,11 @@ else
 fi
 
 printf '[6/6] Verifying GitHub Pages configuration...\n'
-if ! gh api "repos/${OWNER}/${REPO_NAME}/pages" --jq '.html_url' >/dev/null; then
+if ! PAGES_URL="$(gh api "repos/${OWNER}/${REPO_NAME}/pages" --jq '.html_url')" || [[ -z "$PAGES_URL" ]]; then
   printf 'ERROR: Could not verify GitHub Pages.\n' >&2
   exit 1
 fi
 printf '\nPublishing push and Pages configuration succeeded.\n'
 printf 'Repository: https://github.com/%s/%s\n' "$OWNER" "$REPO_NAME"
-printf 'GitHub Pages: https://%s.github.io/%s/\n' "${OWNER,,}" "$REPO_NAME"
+printf 'GitHub Pages: %s\n' "$PAGES_URL"
 printf 'Note: GitHub Pages deployment may still be processing.\n'
